@@ -6,7 +6,6 @@
 
 ![FinTech](https://img.shields.io/badge/FinTech-AI_Powered-6C63FF?style=for-the-badge)
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet)
-![AWS](https://img.shields.io/badge/AWS-Bedrock_%7C_S3-FF9900?style=for-the-badge&logo=amazonaws)
 
 </p>
 
