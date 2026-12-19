@@ -10,7 +10,7 @@ Find the Live application at: https://fintrustai-web-dzgnh0cuapcyg3a2.indiasouth
 
 </p>
 
-<p align="center">
+<p align="center">  
   <b>An intelligent banking onboarding and customer-support platform powered by AI.</b>
   <br/>
   Simplifying KYC processing, streamlining customer onboarding, and empowering banking agents with intelligent assistance.
