@@ -5,15 +5,16 @@
 <p align="center">
 
 ![FinTech](https://img.shields.io/badge/FinTech-AI_Powered-6C63FF?style=for-the-badge)
-![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet)
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Bedrock_%7C_S3-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 </p>
 
-\<p align="center">
-&#x20; \<b>An intelligent banking onboarding and customer-support platform powered by AI.\</b>
-&#x20; \<br />
-&#x20; Simplifying KYC processing, streamlining customer onboarding, and empowering banking agents with intelligent assistance.
-\</p>
+<p align="center">
+  <b>An intelligent banking onboarding and customer-support platform powered by AI.</b>
+  <br/>
+  Simplifying KYC processing, streamlining customer onboarding, and empowering banking agents with intelligent assistance.
+</p>
 
 ---
 
@@ -32,60 +33,50 @@ It brings together two experiences in one platform:
 
 ## ✨ Key Features
 
-| Feature                  | Description                                                 |
-| :----------------------- | :---------------------------------------------------------- |
-| 🔐 Secure Authentication | JWT-based authentication and role-based access.             |
-| 👤 Customer Dashboard    | Personalized banking experience and application management. |
-| 📄 KYC Management        | Secure document upload and storage integration.             |
-| 📊 Application Tracking  | Track submitted banking applications.                       |
-| 🤖 AI Copilot            | Intelligent assistance for banking support agents.          |
-| 🧠 Case Summarization    | Convert customer issues into concise summaries.             |
-| 💬 Suggested Replies     | Generate contextual responses for agents.                   |
-| ❤️ Sentiment Analysis    | Understand customer sentiment.                              |
-| 🎯 Next-Best Actions     | AI-assisted recommendations for issue resolution.           |
+| Feature | Description |
+|:---|:---|
+| 🔐 Secure Authentication | JWT-based authentication and role-based access. |
+| 👤 Customer Dashboard | Personalized banking experience and application management. |
+| 📄 KYC Management | Secure document upload and storage integration. |
+| 📊 Application Tracking | Track submitted banking applications. |
+| 🤖 AI Copilot | Intelligent assistance for banking support agents. |
+| 🧠 Case Summarization | Convert customer issues into concise summaries. |
+| 💬 Suggested Replies | Generate contextual responses for agents. |
+| ❤️ Sentiment Analysis | Understand customer sentiment. |
+| 🎯 Next-Best Actions | AI-assisted recommendations for issue resolution. |
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
+### 🎨 Frontend
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-\</p>
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://html.spec.whatwg.org/)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://www.w3.org/Style/CSS/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-### Backend
+### ⚙️ Backend
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />
-\</p>
+[![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
+[![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 
-### Database & Authentication
+### 🗄️ Database & Authentication
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" />
-\</p>
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-### Cloud & AI
+### ☁️ Cloud & AI
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge\&logo=amazons3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Amazon%20Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/Amazon%20Bedrock-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)" />
-\</p>
+[![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)](https://aws.amazon.com/s3/)
+[![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/bedrock/)
+[![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
 
-### Deployment & Version Control
+### 🚀 Deployment & Version Control
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Azure%20App%20Service-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure%20App%20Service-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)" />
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Azure App Service](https://img.shields.io/badge/Azure_App_Service-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/products/app-service/)
 
 ---
 
@@ -114,14 +105,14 @@ It brings together two experiences in one platform:
                    USER INTERFACE
 ```
 
-### Cloud Architecture
+### ☁️ Cloud Architecture
 
-| Platform | Service        | Purpose                         |
-| :------- | :------------- | :------------------------------ |
-| AWS      | Amazon S3      | KYC document storage            |
-| AWS      | Amazon Bedrock | AI-powered support assistance   |
-| Azure    | App Service    | Application hosting target      |
-| GitHub   | GitHub Actions | Build and deployment automation |
+| Platform | Service | Purpose |
+|:---|:---|:---|
+| AWS | Amazon S3 | KYC document storage |
+| AWS | Amazon Bedrock | AI-powered support assistance |
+| Azure | App Service | Application hosting target |
+| GitHub | GitHub Actions | Build and deployment automation |
 
 ---
 
@@ -219,14 +210,21 @@ FinTrustAI/
 
 ## 👩‍💻 Built With
 
-\<p align="center">   \<b>Full-Stack Development • Cloud Integration • Generative AI\</b> \</p>
+<p align="center">
+  <b>Full-Stack Development • Cloud Integration • Generative AI</b>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Built%20with-Passion-FF69B4?style=for-the-badge](https://img.shields.io/badge/Built%20with-Passion-FF69B4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Powered%20by-Innovation-6C63FF?style=for-the-badge](https://img.shields.io/badge/Powered%20by-Innovation-6C63FF?style=for-the-badge)" /> \</p>
+<p align="center">
 
-\<p align="center">
-&#x20; \<b>FinTrustAI — Trust in Banking. Intelligence in Every Interaction.\</b>
-\</p>
+![Built with Passion](https://img.shields.io/badge/Built_with-Passion-FF69B4?style=for-the-badge)
+![Powered by Innovation](https://img.shields.io/badge/Powered_by-Innovation-6C63FF?style=for-the-badge)
 
-\<p align="center">
-&#x20; ⭐ If you find this project interesting, consider giving it a star!
-\</p>
+</p>
+
+<p align="center">
+  <b>FinTrustAI — Trust in Banking. Intelligence in Every Interaction.</b>
+</p>
+
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
