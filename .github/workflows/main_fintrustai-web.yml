@@ -10,7 +10,6 @@ on:
 jobs:
   build:
     runs-on: windows-latest
-
     permissions:
       contents: read
 
@@ -41,7 +40,6 @@ jobs:
   deploy:
     runs-on: windows-latest
     needs: build
-
     permissions:
       id-token: write
       contents: read
