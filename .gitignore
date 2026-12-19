@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code
+.vscode/
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets and configuration
+.env
+.env.*
+appsettings.Development.json
+secrets.json
+
+# AWS credentials
+.aws/
