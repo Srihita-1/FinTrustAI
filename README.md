@@ -2,11 +2,13 @@
 
 ### Banking, Reimagined with AI.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/FinTech-AI%20Powered-6C63FF?style=for-the-badge](https://img.shields.io/badge/FinTech-AI%20Powered-6C63FF?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/AWS-Bedrock%20%7C%20S3-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Bedrock%20%7C%20S3-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
-\</p>
+<p align="center">
+
+![FinTech](https://img.shields.io/badge/FinTech-AI_Powered-6C63FF?style=for-the-badge)
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet)
+![AWS](https://img.shields.io/badge/AWS-Bedrock_%7C_S3-FF9900?style=for-the-badge&logo=amazonaws)
+
+</p>
 
 \<p align="center">
 &#x20; \<b>An intelligent banking onboarding and customer-support platform powered by AI.\</b>
