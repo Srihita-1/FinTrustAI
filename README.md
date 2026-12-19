@@ -78,37 +78,10 @@ It brings together two experiences in one platform:
 
 ---
 
-## 🏗️ System Architecture
-
-```text
-                    FINTRUSTAI
-                         |
-              +----------+----------+
-              |                     |
-         CUSTOMER PORTAL        AGENT PORTAL
-              |                     |
-              +----------+----------+
-                         |
-                 ASP.NET CORE API
-                         |
-           +-------------+-------------+
-           |             |             |
-        SQLite        AWS S3      AWS Bedrock
-           |             |             |
-      Application      KYC         AI COPILOT
-         Data        Documents     Intelligence
-           |             |             |
-           +-------------+-------------+
-                         |
-                   USER INTERFACE
-```
-
 ### ☁️ Cloud Architecture
 
 | Platform | Service | Purpose |
 |:---|:---|:---|
-| AWS | Amazon S3 | KYC document storage |
-| AWS | Amazon Bedrock | AI-powered support assistance |
 | Azure | App Service | Application hosting target |
 | GitHub | GitHub Actions | Build and deployment automation |
 
@@ -191,7 +164,6 @@ FinTrustAI/
 - Improve transparency in banking application tracking.
 - Reduce repetitive customer-support tasks.
 - Integrate generative AI into real-world banking workflows.
-- Demonstrate practical cloud and full-stack development.
 
 ---
 
